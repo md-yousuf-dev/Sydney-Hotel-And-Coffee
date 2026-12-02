@@ -22,7 +22,7 @@ namespace htel
             double[] costlist = new double[20];
 
            
-            //lopp to repeat the step
+            //loop to repeat the steps
             while (true)
             {
              
