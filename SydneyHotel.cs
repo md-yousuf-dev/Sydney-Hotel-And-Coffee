@@ -95,7 +95,7 @@ namespace htel
 
             //displaying the data in form of table
             Console.WriteLine("\t\t\tSummery of reservation");
-            Console.WriteLine("Name\t\t\tNumber of room\t\tRoom service\t\tCharge");
+            Console.WriteLine("Name\t\t\tNumber of nights\t\tRoom service\t\tCharge");
             for (int j = 0; j < i; j++)
             {
                 Console.WriteLine(name [j]+ "\t\t\t"+ night[j]+"\t\t\t"+ roomservice[j]+"\t\t"+ costlist[j]);

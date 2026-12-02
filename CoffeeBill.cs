@@ -34,7 +34,7 @@ namespace ConsoleApplication
                 }
 
                 // Input If The Customer Is A Reseller
-                Console.Write("Is Customer A Reseller? (y/Y For Yes): ");
+                Console.Write("Is the customer a reseller? (y/n): ");
                 choice = Console.ReadLine().ToLower()[0];
                 bool isReseller = false;
                 if (choice == 'y')
